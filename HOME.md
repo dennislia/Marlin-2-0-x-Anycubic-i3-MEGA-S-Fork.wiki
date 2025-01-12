@@ -24,6 +24,6 @@ Slicer Pre-Gcode:
 
 [Kunt Wurst](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki)
 
-[Anycubic 4MAX Pro 2.0 Store Website](https://https://store.anycubic.com/products/4max-pro-2-0?srsltid=AfmBOoonxbimU3CwnKRbI_1RbAtb_kKi513jOV1DnmVAYmQQiBONep96)
+[Anycubic 4MAX Pro 2.0 Store Website](https://store.anycubic.com/products/4max-pro-2-0?srsltid=AfmBOoonxbimU3CwnKRbI_1RbAtb_kKi513jOV1DnmVAYmQQiBONep96)
 
 [Anycubic 4MAX Pro 2.0 Firmware DownLoad](https://drive.google.com/file/d/11pT9Z9V5SsjTRnjUsyjSaerJddtZPfAp/view)
