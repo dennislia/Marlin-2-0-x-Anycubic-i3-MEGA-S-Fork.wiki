@@ -1,29 +1,27 @@
-Welcome:
+Goal: to add a BLTouch Z Probe to the Anycubic 4Max Pro 2.0 3D printer and to add a New Special LCD Menu to Marlin Firmware, that can be used to perform Mesh Level Calibration without the need for a computer connection, to confidently 3D print off-line.
 
-Links
+Problem:
 
-Goal
+Solution:
 
-Problem
+Hot End:
 
-Solution
+BLTouch:
 
-Hot End
+Adaptor:
 
-BLTouch
+Special Menu:
 
-Adaptor
+4 Point Menu:
 
-Special Menu
+Probe Z-Offset Menu:
 
-4 Point Menu
+Auto Mesh Menu:
 
-Probe Z-Offset Menu
+Test Menu:
 
-Auto Mesh Menu
+Slicer Pre-Gcode:
 
-Test Menu
-
-Slicer Pre-Gcode
-
-[GOOGLE](https://google.com/)
+[Kunt Wurst](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki)
+[Anycubic 4MAX Pro 2.0 Store Website](https://https://store.anycubic.com/products/4max-pro-2-0?srsltid=AfmBOoonxbimU3CwnKRbI_1RbAtb_kKi513jOV1DnmVAYmQQiBONep96)
+[Anycubic 4MAX Pro 2.0 Firmware DownLoad](https://drive.google.com/file/d/11pT9Z9V5SsjTRnjUsyjSaerJddtZPfAp/view)
