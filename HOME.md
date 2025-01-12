@@ -13,4 +13,4 @@ Auto Mesh Menu
 Test Menu
 Slicer Pre-Gcode
 
-[GOOGLE](www.google.com)
+[GOOGLE](https://google.com/)
