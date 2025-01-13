@@ -10,6 +10,8 @@ Hot End:
 
 [Adaptor:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/ADAPTOR)
 
+Wiring:
+
 Special Menu:
 
 4 Point Menu:
