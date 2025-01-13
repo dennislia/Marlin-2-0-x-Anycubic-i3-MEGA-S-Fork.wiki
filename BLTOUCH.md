@@ -1,5 +1,7 @@
 **BLTouch:** Is the solution the problem that the PEI Spring Steel surface is not as level as the Anycubic Ultrabase build plate.
 
+![Specification](https://github.com/user-attachments/assets/942da735-c1cb-404d-957b-6fc4279f350e)
+
 [BLTouch Manufactures Website](https://www.antclabs.com/bltouch)
 
 [BLTouch Specification](https://www.antclabs.com/_files/ugd/f5a1c8_d40d077cf5c24918bd25b6524f649f11.pdf)
