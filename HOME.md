@@ -8,7 +8,7 @@ Hot End:
 
 [BLTouch: ](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/BLTOUCH)
 
-Adaptor:
+[Adaptor:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/ADAPTOR)
 
 Special Menu:
 
