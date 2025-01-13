@@ -4,13 +4,13 @@ Goal: to add a BLTouch Z Probe to the Anycubic 4Max Pro 2.0 3D printer and to ad
 
 [Solutions:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/SOLUTION)
 
-Hot End:
+[Hot End:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/HOT-END)
 
 [BLTouch: ](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/BLTOUCH)
 
 [Adaptor:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/ADAPTOR)
 
-Wiring:
+[Wiring:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/WIRING)
 
 Special Menu:
 
