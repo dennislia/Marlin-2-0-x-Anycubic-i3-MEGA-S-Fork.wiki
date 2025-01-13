@@ -1,6 +1,6 @@
 **Problems:**
 
-1) Some of the surface finish has peeled off of the Anycubic Ultrabase build plate, causing the first layer level to be irregular, resulting in irregular adhesion and surface blemishes in the finished printed item.
+1) Some of the surface finish has peeled off of my Anycubic Ultrabase build plate, causing the first layer level to be irregular, resulting in irregular adhesion and surface blemishes in the finished printed item.
 
 2) PEI Spring Steel Surface is not as level as Anycubic Ultrabase Bed's surface, especially since it will be removed and flexed frequently and is mounted on a magnetized rubbery layer on top of the Ultrabase Bed. 
 
