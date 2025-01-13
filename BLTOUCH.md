@@ -1,4 +1,4 @@
-**BLTouch:** Is the solution the problem that the PEI Spring Steel surface is not as level as the Anycubic Ultrabase build plate.  Using it, with Marlin's firmware Mesh Leveling capabilities, 3D prints will adjust the nozzle Z level to match the build plate's level irregularity.
+**BLTouch:** Is the solution to the problem that the PEI Spring Steel surface is not as level as the Anycubic Ultrabase build plate.  Using it, with Marlin's firmware Mesh Leveling capabilities, 3D prints will adjust the nozzle Z level to match the build plate's level irregularity.
 
 ![Specification](https://github.com/user-attachments/assets/942da735-c1cb-404d-957b-6fc4279f350e)
 
