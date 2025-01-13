@@ -6,7 +6,7 @@ Solution:
 
 Hot End:
 
-BLTouch:
+[BLTouch: ](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/BLTOUCH)
 
 Adaptor:
 
