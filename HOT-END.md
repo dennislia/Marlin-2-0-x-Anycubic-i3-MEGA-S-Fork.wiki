@@ -16,5 +16,5 @@ FRONT Location
 
 BACK: The head cover is held on by the two screws in the rear that mounts it to the base, that rides on the rails.  The front of the cover clips neatly into the base not needing additional screws.
 
-![HEAD_SCREWS](https://github.com/user-attachments/assets/5e6cb44e-05e2-443e-b84b-ab7710afb347)
+![HEAD_SCREWS](https://github.com/user-attachments/assets/b225c9b0-4184-4407-a5aa-f3ad486612d6)
 
