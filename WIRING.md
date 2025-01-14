@@ -2,10 +2,8 @@
 
 ## COLORS 
 
-**GND  5V  SIG     GND   ZMIN**
-
+GND  5V  SIG     GND   ZMIN
 BRN RED YEL      BLK   WHT  Original cable 
-
 ORG YEL GRN      BLU   BLK  Extension cable 
 
 
