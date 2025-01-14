@@ -1,11 +1,6 @@
 Hot End:
 
 
-![HEAD_COVER_4MAX_1](https://github.com/user-attachments/assets/408950bd-c84d-46d7-9678-115708f9e284)
-
-
-![HEAD_COVER_4MAX_2](https://github.com/user-attachments/assets/eb5b8431-91a4-4d10-9dec-04bedc3c1145)
-
 
 ![HEAD_BACK](https://github.com/user-attachments/assets/cfe24ab8-270a-4e08-9380-f8db4af1187d)
 
