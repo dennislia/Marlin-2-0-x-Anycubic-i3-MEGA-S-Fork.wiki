@@ -10,4 +10,4 @@ Solution:
 
 5) The solution to the nozzle tightly pinning the nozzle to a piece of paper on the build plate after all the leveling calibrations, is to add a Nozzle to Build Plate test with the ability to adjust the Probe Z-Offset. 
 
-6) The solution to having to adjusting the nozzle Z height while printing, is to not to need to by add a Test Print test before hand with the ability, to adjust the Probe Z-Offset to confidently achieve a good first layer.
+6) The solution to having to adjusting the nozzle Z height while printing is to not to need to, by adding a Test Print test before hand with the ability, to adjust the Probe Z-Offset to confidently achieve a good first layer.
