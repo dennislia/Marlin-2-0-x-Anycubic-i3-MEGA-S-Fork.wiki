@@ -22,3 +22,7 @@ Ground (Blue extension wire) connection made by connecting the extension cable 2
 
 ![WIRING_-Z](https://github.com/user-attachments/assets/bd0609d3-bcd4-4de8-8ffe-1afeaf03bc5f)
 ![WIRING_ISP_GND](https://github.com/user-attachments/assets/894cd8e3-b86d-4d51-a92c-813a021fcbca)
+
+MAIN BOARD VIEW:
+
+![WIRING_MAIN_BOARD](https://github.com/user-attachments/assets/e469149f-d4c4-4b39-a85b-a04a3a629265)
