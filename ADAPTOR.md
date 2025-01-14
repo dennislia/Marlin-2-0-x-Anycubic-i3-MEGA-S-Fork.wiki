@@ -10,4 +10,4 @@ I designed an adaptor to mount on the top cover of the hot end.  The height abov
 
 [STL File - Adaptor on Thingiverse ](https://www.thingiverse.com/thing:6910939)
 
-With the BLTouch mounted on the center of the hot end cover the X offset is +10mm and Y offset is -54mm from the nozzle.
+With the BLTouch mounted on the center of the hot end cover the Probe X offset is approximately +10mm and Y offset is -54mm from the nozzle.  The Probe Trigger Z offset from the nozzle is approximately -2mm.
