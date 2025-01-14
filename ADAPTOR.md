@@ -9,3 +9,5 @@ I designed an adaptor to mount on the top cover of the hot end.  The height abov
 <img width="760" alt="BLTouchAdaptorSketch" src="https://github.com/user-attachments/assets/acff0140-90e1-4e32-a3fc-aa28e5af0fa8" />
 
 [STL File - Adaptor on Thingiverse ](https://www.thingiverse.com/thing:6910939)
+
+With the BLTouch mounted on the center of the hot end cover the X offset is +10mm and Y offset is -54mm from the nozzle.
