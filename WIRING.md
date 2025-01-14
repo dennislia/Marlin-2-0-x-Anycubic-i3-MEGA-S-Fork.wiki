@@ -2,9 +2,12 @@
 
 ## COLORS 
 
-GND  5V  SIG     GND   ZMIN
-BRN RED YEL      BLK   WHT  Original cable 
-ORG YEL GRN      BLU   BLK  Extension cable 
+GND  5V   SIG      GND   ZMIN
+
+BRN  RED  YEL      BLK   WHT    <----- ORIGINAL CABLE COLORS
+
+ORG  YEL  GRN      BLU   BLK    <----- EXTENSION CABLE COLORS
+
 
 
 SERVO connections:
