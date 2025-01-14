@@ -1,6 +1,13 @@
-Wiring:
+# Wiring:
 
-![Red(+5V)](https://github.com/user-attachments/assets/4e226396-4542-4b93-b994-19ad143e2eb7)
+## COLORS 
+
+**GND  5V  SIG     GND   ZMIN**
+
+BRN RED YEL      BLK   WHT  Original cable 
+
+ORG YEL GRN      BLU   BLK  Extension cable 
+
 
 SERVO connections:
 
