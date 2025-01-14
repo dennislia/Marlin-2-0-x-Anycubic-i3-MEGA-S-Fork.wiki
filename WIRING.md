@@ -7,9 +7,6 @@ BRN  RED  YEL      BLK   WHT    <----- ORIGINAL CABLE COLORS
 ORG  YEL  GRN      BLU   BLK    <----- EXTENSION CABLE COLORS
 
 
-
-
-
 Ground (Orange extension wire) connection made by connecting the extension cable 3 PIN connector to S1 on main board.
 
 +5V (Yellow extension wire) connection made by connecting the extension cable 3 PIN connector to S1 on main board.
