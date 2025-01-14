@@ -1,6 +1,9 @@
 4 Point Level Menu:
 
-Before selecting on the Special Menu you may need to adjust the bed to it's lowest level
+Before pressing the GO button on the Special Menu, you may need to adjust the bed to it's lowest level.  This is because the maximum Z adjustment range of the bed is about 6.5mm and each time the probe is homed the bed level where the probe is trigged is defined at Z=0.
+
+
+
 
 ![4PNT_0_RED](https://github.com/user-attachments/assets/ac8e53ba-75be-4513-bbde-f3a37b315ed5)
 
