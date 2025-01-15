@@ -24,7 +24,7 @@ Goal: to add a BLTouch Z Probe to the Anycubic 4Max Pro 2.0 3D printer and to ad
 
 [Test Menu:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/TEST-MENU)
 
-Slicer Start Gcode:
+[Slicer Start Gcode:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/SLICER-START-GCODE)
 
 [Kunt Wurst](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki)
 
