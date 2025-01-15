@@ -12,9 +12,9 @@ Press "SPECIAL MENU" to proceed.
 
 Press each MENU selection in order to begin 1) 4 Point Level Calibration, 2) Probe Z-Offset Calibration, 3) Auto Mesh Level Calibration and 4) Test.  Each selection brings up a new menu to perform that task.  Subsequently you only need to perform the Menu tasks that have not been Saved or that need to be updated.
  
-When done with these MENUs move down to the next group of Special Menu selections.
-
 ![SPEC_1](https://github.com/user-attachments/assets/a5253316-5957-46a2-8934-3fe27aaf9545)
+
+When done with these MENUs move down to the next group of Special Menu selections.
 
 Next you have the option to 1) Restore memory to the Factory Default EEPROM values, 2) Restore memory to the Last saved EEPROM value or 3) Save the current memory values to EEPROM.
 
