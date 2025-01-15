@@ -1,3 +1,8 @@
+
+![INFO](https://github.com/user-attachments/assets/10b55efd-8aeb-4ff4-9f01-1c99d57c2391)
+
+![PRINT_MENU](https://github.com/user-attachments/assets/8e9e8eaa-90e0-4879-8e8b-7db18ede2b06)
+
 Select Special Menu after pressing Print on the LCD display
 
 ![SPECIAL_MENU_RED](https://github.com/user-attachments/assets/0a4ed270-87bb-4025-8c73-de72d9ea27db)
