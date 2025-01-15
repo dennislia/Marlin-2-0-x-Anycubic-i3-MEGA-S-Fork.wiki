@@ -1,8 +1,7 @@
 Slicer Start Gcode:
 
-Enable and Use Last Saved Mesh Levels:
+Load Last Saved Mesh Levels and Enable Use:
 
-`
 G90                    ;Absolute positioning
 
 M82                    ;Set extruder to absolute mode
@@ -13,7 +12,7 @@ G28                    ;Home
 
 G1 Z5 F{speed_travel}  ;Move the Nozzle to safe level and set speed
 
-M501                   ;Load Mesh
+M501                   ;Load Saved Mesh Levels
 
 M420 S1                ;Enable Mesh Leveling
 
@@ -35,8 +34,7 @@ G1 F{speed_travel}     ;Set move speed
 
 M117 Printing...       ;LCD prompt
 
-G5                      ;Not sure why 4MAXP2 needs this
-`
+G5                     ;Not sure why 4MAXP2 needs this. It was in manual.
 
 
 
