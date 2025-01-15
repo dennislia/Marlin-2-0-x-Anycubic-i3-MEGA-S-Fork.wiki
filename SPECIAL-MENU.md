@@ -2,7 +2,7 @@ Select Special Menu after pressing Print on the LCD display
 
 ![SPECIAL_MENU_RED](https://github.com/user-attachments/assets/0a4ed270-87bb-4025-8c73-de72d9ea27db)
 
-Selection each Task in order to begin with.  Each selection brings up a new menu to perform that task.  Subsequently you only need to perform the Tasks that have not been Save or needs to be updated.  When done with these Tasks move down to the next 4 menu selects to save or not the memory values to Firmware EEPROM.
+Select each Task in order to begin with.  Each selection brings up a new menu to perform that task.  Subsequently you only need to perform the Tasks that have not been Saved or that needs to be updated.  When done with these Tasks move down to the next group of menu selects to save to the memory values to Firmware EEPROM or not.
 
 ![SPEC_1](https://github.com/user-attachments/assets/a5253316-5957-46a2-8934-3fe27aaf9545)
 
