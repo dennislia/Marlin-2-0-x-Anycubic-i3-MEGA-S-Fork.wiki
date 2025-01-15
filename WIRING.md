@@ -25,4 +25,5 @@ Ground (Blue extension wire) connection made by connecting the extension cable 2
 
 MAIN BOARD VIEW:
 
-![WIRING_MAIN_BOARD](https://github.com/user-attachments/assets/e469149f-d4c4-4b39-a85b-a04a3a629265)
+![MAIN_BOARD_LRG](https://github.com/user-attachments/assets/5dad8d28-55cd-4025-8bfb-d5fb98caafaa)
+
