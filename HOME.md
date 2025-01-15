@@ -32,4 +32,4 @@ Slicer Start Gcode:
 
 [Anycubic 4MAX Pro 2.0 Firmware DownLoad](https://drive.google.com/file/d/11pT9Z9V5SsjTRnjUsyjSaerJddtZPfAp/view)
 
-BUILD:
+[Build:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/BUILD)
