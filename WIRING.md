@@ -20,7 +20,8 @@ Zminus (Black extension wire) connection made by connecting a wire between the e
 
 Ground (Blue extension wire) connection made by connecting the extension cable 2 PIN connector to the ISP ground pin:
 
-![WIRING_-Z](https://github.com/user-attachments/assets/bd0609d3-bcd4-4de8-8ffe-1afeaf03bc5f)
+![WIRING_-Z](https://github.com/user-attachments/assets/f540884d-1d67-419a-a594-ddc7b7abed88)
+
 ![WIRING_ISP_GND](https://github.com/user-attachments/assets/894cd8e3-b86d-4d51-a92c-813a021fcbca)
 
 MAIN BOARD VIEW:
