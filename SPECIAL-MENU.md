@@ -10,12 +10,18 @@ Press "SPECIAL MENU" to proceed.
 
 ![SPECIAL_MENU_RED](https://github.com/user-attachments/assets/0a4ed270-87bb-4025-8c73-de72d9ea27db)
 
-Press each MENU selection in order to begin 1) 4 Point Level, 2) Probe Z-Offset, 3) Auto Mesh Level and 4) Test.  Each selection brings up a new menu to perform that task.  Subsequently you only need to perform the Menu tasks that have not been Saved or that need to be updated.  When done with these MENUs move down to the next group of Special Menu selections.
+Press each MENU selection in order to begin 1) 4 Point Level Calibration, 2) Probe Z-Offset Calibration, 3) Auto Mesh Level Calibration and 4) Test.  Each selection brings up a new menu to perform that task.  Subsequently you only need to perform the Menu tasks that have not been Saved or that need to be updated.
+ 
+When done with these MENUs move down to the next group of Special Menu selections.
 
 ![SPEC_1](https://github.com/user-attachments/assets/a5253316-5957-46a2-8934-3fe27aaf9545)
 
-Next you have the option to 1) Load into memory the Factory Default EEPROM values, 2) Load into memory the Last saved EEPROM value or 3) Save the current memory values to EEPROM.
+Next you have the option to 1) Restore memory to the Factory Default EEPROM values, 2) Restore memory to the Last saved EEPROM value or 3) Save the current memory values to EEPROM.
+
+Note: None of the newly calibrated values are save to EEPROM until Save to EEPROM is selected.  If not saved to EEPROM the values will be lost if the printer is turned off.
+
 From here you can Exit the SPECIAL MENU or move down to the next group of Special Menu selections. 
+
 ![SPEC_2](https://github.com/user-attachments/assets/33e1fe5e-105b-4e2f-aa2e-d52004a1e4f6)
 
 ![SPEC_3](https://github.com/user-attachments/assets/51fb1a7e-0bf3-4725-b01c-c220190e6e26)
