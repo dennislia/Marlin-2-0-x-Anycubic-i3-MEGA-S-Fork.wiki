@@ -1,8 +1,6 @@
 4 Point Level Menu:
 
-Before pressing the GO button on the Special Menu, you may need to adjust the bed to it's lowest level.  This is because the maximum Z adjustment range of the bed is about 6.5mm and each time the probe is homed the bed level where the probe is trigged is defined at Z=0.
-
-
+Before selecting on the Special Menu, you may need to adjust the bed to it's lowest level, so you have room to make subsequent nozzle adjustments for Probe Z-Offset.  The maximum Z adjustment range of the bed is about 6.5mm and the worst case BLTouch probe Z-Offset could be as much as 6.6mm, which is more than the bed can move to compensate.  Fortunately the probe Z-Offset is typically 2 to 4mm.  However, a complicating factor is that each time the probe is homed, Marlin re-defines the probe trigger point to be zero(Z=0).  From there the bed must be moved up by the probe Z-Offset so that the nozzle touches a piece of paper on the bed.  If, for example, the bed has been previously adjusted up 3mm and the probe Z-Offset is 2mm, the bed will need to be adjusted up to a total of 5mm (which is ok because it is less than the 6.5mm range).  But next time, if the bed isn't adjusted down, the bed is at 5mm and the bed will again need to be adjusted up 2mm to 7mm (which is outside of the maximum bed adjustment range). So be aware.
 
 
 ![4PNT_0_RED](https://github.com/user-attachments/assets/ac8e53ba-75be-4513-bbde-f3a37b315ed5)
