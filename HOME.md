@@ -18,11 +18,11 @@ Goal: to add a BLTouch Z Probe to the Anycubic 4Max Pro 2.0 3D printer and to ad
 
 [4 Point Level Menu:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/4-POINT-LEVEL-MENU)
 
-Probe Z-Offset Menu:
+[Probe Z-Offset Menu:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/PROBE-Z%E2%80%90OFFSET-MENU)
 
-Auto Mesh Level Menu:
+[Auto Mesh Level Menu:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/AUTO-MESH-LEVEL-MENU)
 
-Test Menu:
+[Test Menu:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/TEST-MENU)
 
 Slicer Start Gcode:
 
