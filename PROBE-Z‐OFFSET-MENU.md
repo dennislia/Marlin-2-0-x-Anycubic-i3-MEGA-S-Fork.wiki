@@ -1,6 +1,10 @@
 Probe Z-Offset Menu:
 
+After selecting the Probe Z-Offset Menu the following LCD screen is presented.  The top LCD line shows the current Probe Z-Offset in memory, that will be used by the Marlin Firmware to move the nozzle to programmed Z level.  If this is a know good level the menu can be exited without recalibrating it.  
 
+To calibrate the Probe Z-Offset select Probe Down.  The Probe will be deploy and the Hot End will move down toward the bed until it is triggered, at which point it will stop and move the X and Y probe offset in order to place the nozzle at the same location where the probe was triggered and stop waiting Nozzle Down and Up to be selected to move the nozzle to a piece of paper on the bed.
+
+Note: Selecting Nozzle Down will move it -0.1mm, until the first time Nozzle Up is selected, then it will move in small increments of -0.02mm.  The first Nozzle Up will move +0.1mm after which it will move up +0.02mm.  This makes it quicker to get to an accurate Probe Z-Offset.
 
 ![PROBE_0_RED](https://github.com/user-attachments/assets/62b24612-a45f-429b-8491-ef2d51c81ffa)
 
