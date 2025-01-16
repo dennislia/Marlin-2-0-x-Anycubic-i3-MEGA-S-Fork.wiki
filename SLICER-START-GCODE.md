@@ -10,13 +10,13 @@ Load Last Saved Mesh Levels and Enable Use:
 
 > G28                    ;Home
 
-> G1 Z5 F{speed_travel}  ;Move the Nozzle to safe level and set speed
+> G1 Z5 F400             ;Move the Nozzle to safe level and set speed
 
 > M501                   ;Load Saved Mesh Levels
 
 > M420 S1                ;Enable Mesh Leveling
 
-> G1 X-5 Y60             ;Wipe Nozzle across Brush
+> G1 X-5 Y60 F4000       ;Wipe Nozzle across Brush
 
 > G1 X-5 Y5
 
