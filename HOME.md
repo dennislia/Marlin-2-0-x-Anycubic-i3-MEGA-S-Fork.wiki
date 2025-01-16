@@ -30,6 +30,6 @@ Goal: to add a BLTouch Z Probe to the Anycubic 4Max Pro 2.0 3D printer and to ad
 
 [Anycubic 4MAX Pro 2.0 Store Website](https://store.anycubic.com/products/4max-pro-2-0?srsltid=AfmBOoonxbimU3CwnKRbI_1RbAtb_kKi513jOV1DnmVAYmQQiBONep96)
 
-[Anycubic 4MAX Pro 2.0 Firmware DownLoad:  Marlin_TFT_4MAXPRO_V1.3.2_0831.ino.hex](https://drive.google.com/file/d/11pT9Z9V5SsjTRnjUsyjSaerJddtZPfAp/view)
+[Anycubic 4MAX Pro 2.0 Store Website Firmware DownLoad: V1.3.2](https://drive.google.com/file/d/11pT9Z9V5SsjTRnjUsyjSaerJddtZPfAp/view)
 
 [Build:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/BUILD)
