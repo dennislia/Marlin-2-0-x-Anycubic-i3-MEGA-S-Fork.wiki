@@ -12,7 +12,7 @@ After feeling comfortable with the nozzle level, select the Test Print for the f
 
 ![TEST_2](https://github.com/user-attachments/assets/c4900695-654f-45f8-a827-3d572a608aa1)
 
-The printer will print a single line single layer pattern, connecting each of the mesh points, as shown below.
+The printer will print a single line single layer pattern at +0.2mm, connecting each of the mesh points, as shown below.
 
 You are looking for the lines to be of uniform width and slightly flattened.  If the lines are not flattened, you can adjust the nozzle down some, with the selections on the previous screen.   If the lines are too flat, you can move the nozzle up some, with the selections on the previous screen.
 
