@@ -2,15 +2,15 @@
 
 Before selecting on the Special Menu:
 
-1) you may need to adjust the Z Adjustment Screw, so that the bed's Z limit switch doesn't prohibit the bed from being manually raised with the leveling screws during 4 Point Leveling or automatically raised under program control during Probe Z-Offset calibration.
+1) you may need to adjust the Z Adjustment Screw, so that the bed's Z limit switch doesn't prohibit the bed from being manually raised with the leveling screws during 4 Point Leveling or automatically raised under program control during Probe Z-Offset calibration.  To do this, first loosen the Butterfly Nut and lower the Adjustable Screw, so that the limit switch won't be tripped when the bed is raised to it's maximum height.  Then raise the bed to its maximum height by adjusting the bed leveling knobs.  Next programmatically move the Nozzle down to touch a piece of paper on the bed, using the Z height controls on the TOOLS | XYZ LCD display.  At this point raise the Adjustable Screw to almost trip the limit switch, and tighten the Butterfly Nut.
 
 <img width="694" alt="Z_SW_LOCATION" src="https://github.com/user-attachments/assets/4d1cfe71-d0c2-497c-a8bb-0869caa9c3c8" />
 
-Adjust to allow the bed to go higher before contacting the limit switch:
+Lower the Adjustable Screw (allow the bed to go higher):
 
 <img width="727" alt="Z_SW_LOWER" src="https://github.com/user-attachments/assets/7d105caf-d91a-4da1-81eb-10f5d823ead8" />
 
-Adjust to keep the bed from going too high:
+Raise the Adjustable Screw (limit the height the bed can go):
 
 <img width="745" alt="Z_SW_RAISE" src="https://github.com/user-attachments/assets/23549175-0d58-4d8d-89ef-4ecc04ac3057" />
 
@@ -21,7 +21,7 @@ The maximum Z adjustment range of the bed is about 6.5mm and the worst case BLTo
 
 <img width="640" alt="BED_NUT_ADJUST" src="https://github.com/user-attachments/assets/1512d4c3-d4a8-467a-8f82-367ae7cae7e7" />
 
-From the Special Menu select 4 Point Level:
+From the Special Menu select 4 Point Level Menu:
 
 ![4PNT_0_RED](https://github.com/user-attachments/assets/ac8e53ba-75be-4513-bbde-f3a37b315ed5)
 
