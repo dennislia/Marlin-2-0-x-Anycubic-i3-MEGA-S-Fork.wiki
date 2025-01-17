@@ -18,7 +18,7 @@ When done with these MENUs move down to the next group of Special Menu selection
 
 Next you have the option to 1) Restore memory to the Factory Default EEPROM values, 2) Restore memory to the Last saved EEPROM value or 3) Save the current memory values to EEPROM.
 
-Note: None of the newly calibrated values are save to EEPROM until Save to EEPROM is selected.  If not saved to EEPROM the values will be lost if the printer is turned off.
+_**Note: None of the newly calibrated values are save to EEPROM until Save to EEPROM is selected.  If not saved to EEPROM the values will be lost if the printer is turned off.**_
 
 From here you can Exit the SPECIAL MENU or move down to the next group of Special Menu Utility selections. 
 
