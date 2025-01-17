@@ -8,10 +8,12 @@ The first line of the LCD display shows the current Probe Z-Offset.  Place a pie
 
 ![TEST_1](https://github.com/user-attachments/assets/a9865775-a71f-4fc1-a991-c3b8a4e20eee)
 
-After feeling comfortable with the nozzle level, select the Test Print for the filament you currently have on the printer.  HOT END AND BED TEMPERATURES: PLA 220C and 60C,  ABS: 240C and 100C,  TPU: 230C and 40C.
+After feeling comfortable with the nozzle level, select the Test Print for the filament you currently have on the printer.  HOT END AND BED TEMPERATURES: PLA 210C and 60C,  ABS: 240C and 100C,  TPU: 230C and 40C.
 
 ![TEST_2](https://github.com/user-attachments/assets/c4900695-654f-45f8-a827-3d572a608aa1)
 
 The printer will print a single line single layer pattern, connecting each of the mesh points, as shown below.
+
+You are looking for the lines to be of uniform width and slightly flattened.  If the lines are not flattened, you can adjust the nozzle down some, with the selections on the previous screen.   If the lines are too flat, you can move the nozzle up some, with the selections on the previous screen.
 
 ![TEST_BED_IMAGE](https://github.com/user-attachments/assets/2d0dc300-53c1-4bc5-badb-32e47fafa367)
