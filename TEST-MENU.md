@@ -1,6 +1,6 @@
 Test Menu:
 
-After selecting the TEST MENU, you are first presented with the ability to check and adjust the nozzle at +0.2 mm above the bed (typical first layer height).  Then you are able to perform a test print in PLA, ABS or TPU.
+After selecting the TEST MENU, you are first presented with the ability to check and adjust the nozzle at +0.2 mm above the bed (typical first layer height).  Then you are able to perform a test print in PLA, ABS or TPU at +0.2mm.
 
 ![TEST_0_RED](https://github.com/user-attachments/assets/615b396d-d736-45dd-8bb4-8e48c0c52947)
 
