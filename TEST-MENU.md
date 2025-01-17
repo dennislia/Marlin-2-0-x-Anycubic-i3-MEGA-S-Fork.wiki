@@ -34,6 +34,6 @@ TEST MENU 2 GCODE:
 
 The printer will print a single line single layer pattern at +0.2mm, connecting each of the mesh points, as shown below.
 
-You are looking for the lines to be of uniform width and slightly flattened.  If the lines are not flattened, you can adjust the nozzle down some, with the selections on the previous screen.   If the lines are too flat, you can move the nozzle up some, with the selections on the previous screen.
+You are looking for the lines to be of uniform width and slightly flattened.  If the lines are not flattened, you can adjust the nozzle down some, with the selections on the previous screen.   If the lines are too flat, you can move the nozzle up some, with the selections on the previous screen.  If the thickness is not uniform over the bed, you might need to preform Auto Mesh Leveling again.
 
 ![TEST_BED_IMAGE](https://github.com/user-attachments/assets/2d0dc300-53c1-4bc5-badb-32e47fafa367)
