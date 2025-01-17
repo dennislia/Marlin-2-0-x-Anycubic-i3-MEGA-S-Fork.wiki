@@ -15,7 +15,7 @@ Adjust to keep the bed from going too high:
 <img width="745" alt="Z_SW_RAISE" src="https://github.com/user-attachments/assets/23549175-0d58-4d8d-89ef-4ecc04ac3057" />
 
  
-2) you may need to adjust the bed to it's lowest level, so that you have room to make subsequent nozzle adjustments for Probe Z-Offset.  
+2) you may need to adjust the bed to it's lowest level, so that you have room to make subsequent programmatic nozzle adjustments for Probe Z-Offset calibration.  
 
 The maximum Z adjustment range of the bed is about 6.5mm and the worst case BLTouch probe Z-Offset could be as much as 6.6mm, which is more than the bed can move to compensate.  Fortunately the probe Z-Offset is typically 2 to 4mm.  However, a complicating factor is that each time the probe is homed, Marlin re-defines the probe trigger point to be zero(Z=0).  From there the bed must be moved up by the probe Z-Offset so that the nozzle touches a piece of paper on the bed.  If, for example, the bed has been previously adjusted up 3mm and the probe Z-Offset is 2mm, the bed will need to be adjusted up to a total of 5mm (which is ok because it is less than the 6.5mm range).  But next time, if the bed isn't adjusted down, the bed is at 5mm and the bed will again need to be adjusted up 2mm to 7mm (which is outside of the maximum bed adjustment range). So be aware.
 
