@@ -6,6 +6,8 @@ The Auto Mesh Level Menu can be selected from the Special Menu.
 
 The first 3 items are toggles for selected items.  Three increasing frequency sounds indicates that the selection is ON or Enabled and three decreasing frequency sounds indicates that the selection is OFF or Disabled.  Heating the Bed may cause bed surface level variations due to thermal expansion.  If you want to bed to be at temperature before starting the auto mesh leveling, you can return from the Special Menu and not the bed temperature at the top of the print 4MAX LCD screen, the come back to the special menu by selecting print again.
 
+_AUTO MESH LEVEL MENU GCODE:_
+
 1) M140 S60 or M140 S0
 
 2) M401 S1 or M401 S0
