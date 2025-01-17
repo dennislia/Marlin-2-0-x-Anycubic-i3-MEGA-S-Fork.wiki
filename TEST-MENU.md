@@ -1,1 +1,17 @@
 Test Menu:
+
+After selecting the TEST MENU, you are first presented with the ability to check and adjust the nozzle at +0.2 mm above the bed (typical first layer height).  
+
+![TEST_0_RED](https://github.com/user-attachments/assets/615b396d-d736-45dd-8bb4-8e48c0c52947)
+
+The first line of the LCD display shows the current Probe Z-Offset.  Place a piece of paper on the bed and select Probe Down.  This will move the nozzle to Z=0.2mm.  If the nozzle is pinned to the bed, move the nozzle Up until it is just brushing the paper.  The Probe Z-Offset will be changed as you move the nozzle.  Remember to save the change to EEPROM before exiting the Special Menu, so that it will apply again after the printer is turn off and on again.
+
+![TEST_1](https://github.com/user-attachments/assets/a9865775-a71f-4fc1-a991-c3b8a4e20eee)
+
+After feeling comfortable with the nozzle level, select the Test Print for the filament you currently have on the printer.  
+
+![TEST_2](https://github.com/user-attachments/assets/c4900695-654f-45f8-a827-3d572a608aa1)
+
+The printer will print a single layer pattern, connection each of the mesh points, as shown below.
+
+![TEST_BED_IMAGE](https://github.com/user-attachments/assets/2d0dc300-53c1-4bc5-badb-32e47fafa367)
