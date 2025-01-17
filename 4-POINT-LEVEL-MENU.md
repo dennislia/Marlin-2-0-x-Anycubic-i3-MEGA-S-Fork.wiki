@@ -21,6 +21,8 @@ The maximum Z adjustment range of the bed is about 6.5mm and the worst case BLTo
 
 <img width="640" alt="BED_NUT_ADJUST" src="https://github.com/user-attachments/assets/1512d4c3-d4a8-467a-8f82-367ae7cae7e7" />
 
+From the Special Menu select 4 Point Level:
+
 ![4PNT_0_RED](https://github.com/user-attachments/assets/ac8e53ba-75be-4513-bbde-f3a37b315ed5)
 
 Select each point A to D and adjust the Bed Leveling Screws so that the nozzle just brushes the paper.
