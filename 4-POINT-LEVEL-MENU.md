@@ -10,7 +10,7 @@ Adjust to allow the bed to go higher before contacting the limit switch:
 
 <img width="727" alt="Z_SW_LOWER" src="https://github.com/user-attachments/assets/7d105caf-d91a-4da1-81eb-10f5d823ead8" />
 
-Adjust so that the limit switch to be contacted at a lower height:
+Adjust to keep the bed from going too high:
 
 <img width="745" alt="Z_SW_RAISE" src="https://github.com/user-attachments/assets/23549175-0d58-4d8d-89ef-4ecc04ac3057" />
 
