@@ -6,7 +6,7 @@ After selecting the TEST MENU, you are first presented with the ability to check
 
 The first line of the LCD display shows the current Probe Z-Offset.  Place a piece of paper on the bed and select Probe Down.  This will move the nozzle to Z=0.2mm.  If the nozzle is pinned to the bed, move the nozzle Up until it is just brushing the paper.  The Probe Z-Offset will be changed as you move the nozzle.  Remember to save the change to EEPROM before exiting the Special Menu, so that it will apply again after the printer is turn off and on again.
 
-TEST MENU 1 GCODE:
+_TEST MENU 1 GCODE:_
 
 1) Display Probe-ZOffset
 
@@ -20,7 +20,7 @@ TEST MENU 1 GCODE:
 
 After feeling comfortable with the nozzle level, select the Test Print for the filament you currently have on the printer.  HOT END AND BED TEMPERATURES: PLA 210C and 60C,  ABS: 240C and 100C,  TPU: 230C and 40C.
 
-TEST MENU 2 GCODE:
+_TEST MENU 2 GCODE:_
 
 1) G26 H210 B60 L0.2 P5 R20
 
