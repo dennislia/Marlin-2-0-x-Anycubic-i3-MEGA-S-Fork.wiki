@@ -1,6 +1,6 @@
 Auto Mesh Level Menu:
 
-The Auto Mesh Level Menu can be selected from the Special Menu. 
+The Auto Mesh Level Menu can be selected from the Special Menu, to measure Z-Offset at 20 mesh points. 5 along the X axis and 4 along the Y axis.  
 
 ![MESH_0_RED](https://github.com/user-attachments/assets/1d06a9bb-d1c0-4497-ad1a-3013cc036810)
 
