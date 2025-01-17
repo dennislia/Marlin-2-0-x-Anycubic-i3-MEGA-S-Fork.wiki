@@ -22,9 +22,40 @@ _**Note: None of the newly calibrated values are save to EEPROM until Save to EE
 
 From here you can Exit the SPECIAL MENU or move down to the next group of Special Menu Utility selections. 
 
+_UTILITY SPECIAL MENU GCODE:_
+
+1) M502
+
+2) M501
+
+3) M500
+
+4) Exit Special Menu
+
+
 ![SPEC_2](https://github.com/user-attachments/assets/33e1fe5e-105b-4e2f-aa2e-d52004a1e4f6)
 
+_UTILITY SPECIAL MENU GCODE:_
+
+1) 
+
+2) 
+
+3)
+
+4) 
+
 ![SPEC_3](https://github.com/user-attachments/assets/51fb1a7e-0bf3-4725-b01c-c220190e6e26)
+
+_UTILITY SPECIAL MENU GCODE:_
+
+1) 
+
+2) 
+
+3)
+
+4) 
 
 ![SPEC_4](https://github.com/user-attachments/assets/59a1ea4f-b291-4ab8-8fa2-6eb22fb7e83c)
 
