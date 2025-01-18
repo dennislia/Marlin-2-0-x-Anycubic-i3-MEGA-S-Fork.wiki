@@ -37,23 +37,23 @@ _UTILITY SPECIAL MENU GCODE:_
 
 _UTILITY SPECIAL MENU GCODE:_
 
-1) 
+1) Got to Flow Rate Menu
 
-2) 
+2) M140 S60
 
-3)
+3) M600
 
-4) 
+4) Press LCD Resume ... I think
 
 ![SPEC_3](https://github.com/user-attachments/assets/51fb1a7e-0bf3-4725-b01c-c220190e6e26)
 
 _UTILITY SPECIAL MENU GCODE:_
 
-1) 
+1) M412 H0 S0
 
-2) 
+2) M412 H0 S1
 
-3)
+3) G28\nG90\nG1 Z20\nG1 X105 Y135 F4000\nG1 Z5\nM106 S172\nG4 P500\nM303 E0 S215 C15 U1\nG4 P500\nM107\nG28\nG1 Z10\nM84\nM500\nM300 S440 P200
 
 4) 
 
