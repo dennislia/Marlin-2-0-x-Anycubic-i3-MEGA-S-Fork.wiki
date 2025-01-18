@@ -37,7 +37,7 @@ _UTILITY SPECIAL MENU GCODE:_
 
 _UTILITY SPECIAL MENU GCODE:_
 
-1) Got to Flow Rate Menu
+1) Goto Flow Rate Menu
 
 2) M140 S60
 
