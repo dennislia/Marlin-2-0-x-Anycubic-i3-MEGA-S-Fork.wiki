@@ -47,7 +47,7 @@ _UTILITY SPECIAL MENU GCODE:_
 
 ![SPEC_3](https://github.com/user-attachments/assets/51fb1a7e-0bf3-4725-b01c-c220190e6e26)
 
-The PID controller (proportional-integral-derivative controller) reliably controls the heating of bed and nozzle. "Tuning" overwrites the values set in firmware and the heating is recalibrated. This is important when printing significantly higher temperatures and this may result in fluctuations.  The standard PID tuning takes several minutes. A beep confirms successful tuning.
+The PID controller (proportional-integral-derivative controller) reliably controls the heating of bed and nozzle. "Tuning" overwrites the values set in firmware and the heating is recalibrated. This is important when printing significantly higher temperatures and this may result in fluctuations.  The standard PID tuning takes several minutes. A beep confirms successful tuning.  However, it is important to know that under certain circumstances (very high or very low ambient temperature) the PID tuning even worsens the heating behavior. Here it is then necessary to reload the default / standard values.
 
 _UTILITY SPECIAL MENU GCODE:_
 
