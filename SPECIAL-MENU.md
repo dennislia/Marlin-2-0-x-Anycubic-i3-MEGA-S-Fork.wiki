@@ -16,7 +16,7 @@ Press each MENU selection in order to begin 1) 4 Point Level Calibration, 2) Pro
 
 When done with these MENUs move down to the next group of Special Menu selections.
 
-Next you have the option to 1) Restore memory to the Factory Default EEPROM values, 2) Restore memory to the Last saved EEPROM value or 3) Save the current memory values to EEPROM.
+Next you have the option to 1) Restore memory to the Factory Default EEPROM values, 2) Restore memory to the Last saved EEPROM values or 3) Save the current memory values to EEPROM.
 
 _**Note: None of the newly calibrated values are save to EEPROM until Save to EEPROM is selected.  If not saved to EEPROM the values will be lost if the printer is turned off.**_
 
