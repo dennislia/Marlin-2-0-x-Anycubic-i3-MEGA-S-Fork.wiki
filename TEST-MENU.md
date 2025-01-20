@@ -18,7 +18,9 @@ _TEST MENU 1 GCODE:_
 
 ![TEST_1](https://github.com/user-attachments/assets/a9865775-a71f-4fc1-a991-c3b8a4e20eee)
 
-After feeling comfortable with the nozzle level, select the Test Print for the filament you currently have on the printer.  HOT END AND BED TEMPERATURES: PLA 210C and 60C,  ABS: 240C and 100C,  TPU: 230C and 40C.
+After feeling comfortable with the nozzle level, select the Test Print for the filament you currently have on the printer.  
+
+HOT END AND BED TEMPERATURES: PLA 210C and 60C,  ABS: 240C and 100C,  TPU: 230C and 40C.
 
 _TEST MENU 2 GCODE:_
 
