@@ -20,9 +20,9 @@ Next you have the option to 1) Restore memory to the Factory Default EEPROM valu
 
 _**Note: None of the newly calibrated values are save to EEPROM until Save to EEPROM is selected.  If not saved to EEPROM the values will be lost if the printer is turned off.**_
 
-From here you can Exit the SPECIAL MENU or move down to the next group of Special Menu Utility selections. 
+From here move down to the next group of EEPROM related selections.  After selection your preferred EEPROM selection you may Exit the Special Menu or move down to additional Utility Special Menu selections.
 
-_UTILITY SPECIAL MENU GCODE:_
+_EEPROM RELATED SELECTIONS GCODE:_
 
 1) M502
 
