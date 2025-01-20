@@ -4,7 +4,7 @@ After selecting the TEST MENU, you are first presented with the ability to check
 
 ![TEST_0_RED](https://github.com/user-attachments/assets/615b396d-d736-45dd-8bb4-8e48c0c52947)
 
-The first line of the LCD display shows the current Probe Z-Offset.  Place a piece of paper on the bed and select Probe Down.  This will move the nozzle to Z=+0.2mm.  If the nozzle is pinned to the bed, move the nozzle Up until it is just brushing the paper.  The Probe Z-Offset will be changed as you move the nozzle.  Remember to save the change to EEPROM before exiting the Special Menu, so that it will apply again after the printer is turn off and on again.
+The first line of the LCD display shows the current Probe Z-Offset.  Place a piece of paper on the bed and select Test Nozzle.  This will move the nozzle to Z=+0.2mm.  If the nozzle is pinned to the bed, move the nozzle Up until it is just brushing the paper.  The Probe Z-Offset will be changed as you move the nozzle.  Remember to save the change to EEPROM before exiting the Special Menu, so that it will apply again after the printer is turned off and on again.
 
 _TEST MENU 1 GCODE:_
 
