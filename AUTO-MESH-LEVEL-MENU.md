@@ -4,7 +4,7 @@ The Auto Mesh Level Menu can be selected from the Special Menu, to measure Z-Off
 
 ![MESH_0_RED](https://github.com/user-attachments/assets/1d06a9bb-d1c0-4497-ad1a-3013cc036810)
 
-The first 3 items are toggles for selected items.  Three increasing frequency sounds indicates that the selection is ON or Enabled and three decreasing frequency sounds indicates that the selection is OFF or Disabled.  Heating the Bed may cause bed surface level variations due to thermal expansion.  If you want to bed to be at temperature before starting the auto mesh leveling, you can return from the Special Menu and not the bed temperature at the top of the print 4MAX LCD screen, the come back to the special menu by selecting print again.
+The first 3 items are toggles for selected items.  Three increasing frequency sounds indicates that the selection is ON or Enabled and three decreasing frequency sounds indicates that the selection is OFF or Disabled.  Heating the Bed may cause bed surface level variations due to thermal expansion.  If you want the bed to be at temperature before starting the auto mesh leveling, you can return from the Special Menu and note the bed temperature at the top of the print 4MAX LCD screen, then come back to the special menu by selecting print again.
 
 _AUTO MESH LEVEL MENU GCODE:_
 
