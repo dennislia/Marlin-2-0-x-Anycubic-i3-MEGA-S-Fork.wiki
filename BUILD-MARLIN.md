@@ -7,19 +7,29 @@ Open VSCode Package Manager
 
 ![image](https://github.com/user-attachments/assets/7325c31c-8f2b-4e4a-becf-cdf48c97109f)
 
+.
+
 3) Copy Github Marlin software directory to a Folder on your local machine.
 
 <img width="901" alt="DownLoadGit" src="https://github.com/user-attachments/assets/c4692873-5125-4854-a753-3b8a9369f512" />
+
+.
 
 4) In Visual Studio open the Folder on your local machine.
 
 <img width="516" alt="VSOpenFolder" src="https://github.com/user-attachments/assets/4ca0ddf7-ebf3-4d1c-b607-1aacc21157ea" />
 
+.
+
 5) On bottom menu bar click the Check Mark (Build) button.  This builds the directory and opens the Output window in Visual Studio.
 
+<img width="874" alt="VSBUILD2" src="https://github.com/user-attachments/assets/fc468b4c-e091-4954-9f15-1864e35dc6a2" />
+
 
 .
+
 .
+
 .
 
 Serious Build (with source control) - major changes and features to share with others
