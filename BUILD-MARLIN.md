@@ -42,7 +42,15 @@ Serious Build (with source control) - major changes and features to share with o
 
 4) Fork the Github Marlin software directory to your local machine.
 
+<img width="1149" alt="FORK" src="https://github.com/user-attachments/assets/379c60c5-8976-4555-8b17-30edaa8c86dc" />
+
+.
+
 5) Create a New Branch from the Forked director in Visual Studio.
+
+<img width="672" alt="BRANCH" src="https://github.com/user-attachments/assets/604eaea5-4ad8-4f6c-a21c-eac9eb0b38b0" />
+
+.
 
 6) Make your changes and added features in the New Branch
 
