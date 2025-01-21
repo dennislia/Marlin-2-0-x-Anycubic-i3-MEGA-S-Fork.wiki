@@ -14,9 +14,9 @@ _PROBE Z-OFFSET MENU GCODE_
 
 2) M851 Z0\nG90\nG1 F4000 X125 Y159 Z15\nM401\nG38.2 F400 Z0\nG60 S0\nM402\nG91\nG1 F4000 X+10 Y-45\nG90\nG61 F400 S0 Z
 
-3) G91\nG1 F400 Z0.1\nG90   or   G91\nG1 F400 Z0.02\nG90
+3) G91\nG1 F400 Z0.1\nG90   or   G91\nG1 F400 Z0.02\nG90      // soft endstops are disabled
 
-4) G91\nG1 F400 Z-0.1\nG90   or   G91\nG1 F400 Z-0.02\nG90
+4) G91\nG1 F400 Z-0.1\nG90   or   G91\nG1 F400 Z-0.02\nG90    // soft endstops are disabled
 
 ![PROBE_1](https://github.com/user-attachments/assets/092cdea0-873e-428d-9d73-236c88a512ec)
 
