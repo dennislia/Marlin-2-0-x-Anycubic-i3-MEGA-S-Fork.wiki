@@ -54,6 +54,6 @@ Serious Build (with source control) - major changes and features to share with o
 
 6) Make your changes and added features in the New Branch
 
-7)
+7) [Working with GitHub in VS](https://code.visualstudio.com/docs/sourcecontrol/github)
 
-[Mark Down Editing](https://code.visualstudio.com/Docs/languages/markdown)
+8) [Mark Down Language](https://code.visualstudio.com/Docs/languages/markdown)
