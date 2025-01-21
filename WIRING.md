@@ -1,10 +1,12 @@
 # Wiring: 
 
-GND  +5V  SIGNAL   GND   Zminus
+The BLTouch Extension cable wire colors are different than the Original cable:
 
-BRN  RED  YEL      BLK   WHT    <----- ORIGINAL CABLE COLORS
+**GND..+5V..SIGNAL...GND..Zminus**
 
-ORG  YEL  GRN      BLU   BLK    <----- EXTENSION CABLE COLORS
+BRN...RED...YEL.........BLK....WHT    <----- ORIGINAL CABLE COLORS
+
+ORG...YEL...GRN........BLU....BLK    <----- EXTENSION CABLE COLORS
 
 
 1) Ground (Orange extension wire) connection made by connecting the extension cable 3 PIN connector to S1 on main board.
