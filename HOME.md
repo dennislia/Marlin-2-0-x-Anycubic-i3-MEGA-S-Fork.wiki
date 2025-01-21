@@ -28,7 +28,7 @@ You will need to use the BLTouch Adaptor that I designed [here](https://github.c
 
 [Slicer Start Gcode:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/SLICER-START-GCODE)
 
-[Kunt Wurst](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki)
+[Kuntwurst](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki)
 
 [Anycubic 4MAX Pro 2.0 Store Website](https://store.anycubic.com/products/4max-pro-2-0?srsltid=AfmBOoonxbimU3CwnKRbI_1RbAtb_kKi513jOV1DnmVAYmQQiBONep96)
 
