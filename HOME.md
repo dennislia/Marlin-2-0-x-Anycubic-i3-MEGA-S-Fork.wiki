@@ -12,7 +12,7 @@ You will need to use the BLTouch Adaptor that I designed [here](https://github.c
 
 [BLTouch: ](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/BLTOUCH)
 
-[BLTouch Adaptor:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/ADAPTOR)
+[Adaptor:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/ADAPTOR)
 
 [Wiring:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/WIRING)
 
