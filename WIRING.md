@@ -2,6 +2,8 @@
 
 The BLTouch Extension cable wire colors are different than the Original cable:
 
+**....3 PIN CONN...........2 PIN CONN**
+
 **GND..+5V..SIGNAL...GND..Zminus**
 
 BRN...RED...YEL.........BLK....WHT    <----- ORIGINAL CABLE COLORS
