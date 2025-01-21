@@ -1,16 +1,26 @@
 Quick and Dirt Build (no source control) - minimal personal changes
 
-1) Download and Install free Visual Studio.
+1) [Download and Install free Visual Studio](https://visualstudio.microsoft.com/downloads/)
 
-2) Install PlatformIO extension to Visual Studio.
+2) [Install PlatformIO extension to Visual Studio](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide)
+Open VSCode Package Manager
 
-3) Copy Github Marlin software directory to your local machine.
+![image](https://github.com/user-attachments/assets/7325c31c-8f2b-4e4a-becf-cdf48c97109f)
 
-4) In Visual Studio open directory on your local machine.
+3) Copy Github Marlin software directory to a Folder on your local machine.
+
+<img width="901" alt="DownLoadGit" src="https://github.com/user-attachments/assets/c4692873-5125-4854-a753-3b8a9369f512" />
+
+4) In Visual Studio open the Folder on your local machine.
+
+<img width="516" alt="VSOpenFolder" src="https://github.com/user-attachments/assets/4ca0ddf7-ebf3-4d1c-b607-1aacc21157ea" />
 
 5) On bottom menu bar click the Check Mark (Build) button.  This builds the directory and opens the Output window in Visual Studio.
 
 
+.
+.
+.
 
 Serious Build (with source control) - major changes and features to share with others
 
@@ -27,3 +37,5 @@ Serious Build (with source control) - major changes and features to share with o
 6) Make your changes and added features in the New Branch
 
 7)
+
+[Mark Down Editing](https://code.visualstudio.com/Docs/languages/markdown)
