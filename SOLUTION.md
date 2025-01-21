@@ -6,7 +6,7 @@ Solution:
 
 3) The solution to the BLTouch Probe X and Y nozzle offsets being hardcoded into the Kunt Wurst Marlin Firmware, is to build a new Custom Marlin Firmware (built from the core Kunt Wurst code), encapsulating the 4MAX Pro 2.0 offsets.
 
-4) The soluton to the Kunt Wurst Special Menu BLTouch Probe Z-Offset not working, is to write a new procedure to measure the distance of the probe trigger point to the nozzle height. 
+4) The soluton to the Kuntwurst Special Menu BLTouch Probe Z-Offset not working, is to write a new procedure to measure the distance of the probe trigger point to the nozzle height. 
 
 5) The solution to the nozzle tightly pinning the nozzle to a piece of paper on the build plate after all the leveling calibrations, is to add a Nozzle to Build Plate test with the ability to adjust the Probe Z-Offset. 
 
