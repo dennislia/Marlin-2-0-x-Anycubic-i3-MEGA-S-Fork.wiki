@@ -12,9 +12,9 @@ _TEST MENU 1 GCODE:_
 
 2) G90\nG1 F400 Z0.2
 
-3) G91\nG1 F400 Z0.02\nG90
+3) M211 S0\nG91\nG1 F400 Z0.02\nG90\nM211 S1
 
-4) G91\nG1 F400 Z-0.02\nG90
+4) M211 S0\nG91\nG1 F400 Z-0.02\nG90\nM211 S1
 
 ![TEST_1](https://github.com/user-attachments/assets/a9865775-a71f-4fc1-a991-c3b8a4e20eee)
 
