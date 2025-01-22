@@ -29,6 +29,7 @@ Open VSCode Package Manager
 .
 
 .
+***
 
 .
 
@@ -57,3 +58,8 @@ Serious Build (with source control) - major changes and features to share with o
 7) [Working with GitHub in VS](https://code.visualstudio.com/docs/sourcecontrol/github)
 
 8) [Mark Down Language](https://code.visualstudio.com/Docs/languages/markdown)
+
+
+***
+
+[Howto:-Compile-Firmware-with-PlatformIO](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Howto:-Compile-Firmware-with-PlatformIO)
