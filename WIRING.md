@@ -27,7 +27,7 @@ ORG...YEL...GRN........BLU....BLK    <----- EXTENSION CABLE COLORS
 ![WIRING_-Z](https://github.com/user-attachments/assets/f540884d-1d67-419a-a594-ddc7b7abed88)
 ![WIRING_ISP_GND](https://github.com/user-attachments/assets/894cd8e3-b86d-4d51-a92c-813a021fcbca)
 
-MAIN BOARD VIEW:
+MAIN BOARD VIEW: My 4MAX Pro 2.0 has the Trilgorilla 0.0.2 Mainboard.
 
 ![MAIN_BOARD_LRG](https://github.com/user-attachments/assets/5dad8d28-55cd-4025-8bfb-d5fb98caafaa)
 
