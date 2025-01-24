@@ -40,3 +40,4 @@ You will need to use the BLTouch Adaptor that I designed [here](https://github.c
 
 [gCode Syntax](https://marlinfw.org/meta/gcode/)
 
+[UPLOAD BUILD TO PRINTER:](https://github.com/dennislia/Marlin-2-0-x-Anycubic-i3-MEGA-S-Fork/wiki/UPLOAD-BUILD-TO-PRINTER:)
